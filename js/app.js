@@ -110,4 +110,51 @@ document.addEventListener('DOMContentLoaded', function() {
             window.location.href = prefix + page;
         });
     }
+
+    // Powiększanie zdjęć projektów w portfolio po kliknięciu
+    const zoomImages = document.querySelectorAll('#main-content .card-img-top');
+    if (zoomImages.length && window.bootstrap) {
+        const lang = document.documentElement.lang || 'pl';
+        const closeLabel = { pl: 'Zamknij', en: 'Close', de: 'Schließen', fr: 'Fermer' }[lang] || 'Zamknij';
+        const enlargeLabel = { pl: 'Powiększ zdjęcie: ', en: 'Enlarge image: ', de: 'Bild vergrößern: ', fr: "Agrandir l'image : " }[lang] || 'Powiększ zdjęcie: ';
+
+        const modalEl = document.createElement('div');
+        modalEl.className = 'modal fade';
+        modalEl.id = 'image-zoom-modal';
+        modalEl.tabIndex = -1;
+        modalEl.setAttribute('aria-hidden', 'true');
+        modalEl.innerHTML =
+            '<div class="modal-dialog modal-dialog-centered modal-xl">' +
+                '<div class="modal-content bg-transparent border-0">' +
+                    '<img class="rounded-3 d-block" alt="">' +
+                    '<button type="button" class="btn-close" data-bs-dismiss="modal"></button>' +
+                '</div>' +
+            '</div>';
+        modalEl.querySelector('.btn-close').setAttribute('aria-label', closeLabel);
+        document.body.appendChild(modalEl);
+
+        const modalImg = modalEl.querySelector('img');
+        const modal = new bootstrap.Modal(modalEl);
+        // Klik w tło (poza zdjęciem) też zamyka okno
+        modalEl.querySelector('.modal-content').addEventListener('click', function (e) {
+            if (e.target === this) modal.hide();
+        });
+
+        zoomImages.forEach(function (img) {
+            img.classList.add('zoomable');
+            img.tabIndex = 0;
+            img.setAttribute('role', 'button');
+            img.setAttribute('aria-label', enlargeLabel + img.alt);
+            const open = function () {
+                // data-full wskazuje wersję w wyższej rozdzielczości (img/full/), jeśli istnieje
+                modalImg.src = img.dataset.full || img.currentSrc || img.src;
+                modalImg.alt = img.alt;
+                modal.show();
+            };
+            img.addEventListener('click', open);
+            img.addEventListener('keydown', function (e) {
+                if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(); }
+            });
+        });
+    }
 });

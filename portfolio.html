@@ -90,7 +90,20 @@
                 <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
                     <div class="col">
                         <div class="card h-100 text-center">
-                            <img src="img/project-manager.png" class="card-img-top" loading="lazy" alt="Project Manager">
+                            <img src="img/dance-school-rails.png" class="card-img-top" data-full="img/full/dance-school-rails.webp" loading="lazy" alt="Grafik szkoły tańca">
+                            <div class="card-body">
+                                <h5 class="card-title">Grafik szkoły tańca</h5>
+                                <p class="card-text">Zapisy na zajęcia w szkole tańca: gdy grupa jest pełna, uczestnik trafia na listę rezerwową, a po zwolnieniu miejsca pierwsza osoba wchodzi automatycznie. Instruktor sprawdza obecność na telefonie, a każde wejście schodzi z karnetu. Rails 8 + Hotwire + Tailwind, testy w RSpec.</p>
+                                <div class="d-flex flex-column align-items-center gap-2">
+                                    <a href="https://dance-school-rails.onrender.com/" target="_blank" rel="noopener" class="btn btn-outline-dark btn-sm">Zobacz demo</a>
+                                    <a href="https://github.com/kamilszwaradzki/fullstack-ruby-on-rails" target="_blank" class="btn btn-dark btn-sm">Zobacz kod</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card h-100 text-center">
+                            <img src="img/project-manager.png" class="card-img-top" data-full="img/full/project-manager.webp" loading="lazy" alt="Project Manager">
                             <div class="card-body">
                                 <h5 class="card-title">Project Manager</h5>
                                 <p class="card-text">Kanban do zarządzania projektami i zadaniami — dla zespołów, które chcą ogarnąć pracę bez płacenia za Jira czy Trello. Laravel 11/12 + Tailwind + Alpine.js, drag&drop, komentarze, tryb ciemny.</p>
@@ -100,10 +113,10 @@
                     </div>
                     <div class="col">
                         <div class="card h-100 text-center">
-                            <img src="img/realtime-dashboard.png" class="card-img-top" loading="lazy" alt="Realtime Dashboard">
+                            <img src="img/realtime-dashboard.png" class="card-img-top" data-full="img/full/realtime-dashboard.webp" loading="lazy" alt="Realtime Dashboard">
                             <div class="card-body">
                                 <h5 class="card-title">Realtime Dashboard</h5>
-                                <p class="card-text">Dashboard do monitorowania kluczowych metryk systemu (CPU, pamięć, sieć, dysk) na żywo. Przydatny wszędzie tam, gdzie trzeba widzieć stan infrastruktury w czasie rzeczywistym — interfejs zostaje płynny nawet przy setkach aktualizacji na sekundę dzięki Angular + WebSocket + inteligentnemu zarządzaniu przepływem danych.</p>
+                                <p class="card-text">Dashboard z metrykami systemu (CPU, pamięć, sieć, dysk) odświeżanymi na żywo przez WebSocket. Serwer celowo wysyła serie wiadomości i błędy oraz zrywa połączenie, a interfejs zostaje płynny: przełączane strategie backpressure w RxJS i ponowne łączenie z wykładniczym opóźnieniem. Angular 21 + Signals + Chart.js.</p>
                                 <a href="https://github.com/kamilszwaradzki/realtime-dashboard" target="_blank" class="btn btn-dark btn-sm">Zobacz kod</a>
                             </div>
                         </div>
@@ -123,8 +136,48 @@
                             <img src="img/woocommerce-integration.gif" class="card-img-top" loading="lazy" alt="WooCommerce integration">
                             <div class="card-body">
                                 <h5 class="card-title">WooCommerce Integration</h5>
-                                <p class="card-text">Demo integracji WooCommerce z zewnętrznym REST API — pokazuje, jak podłączyć sklep do zewnętrznego systemu (np. CRM lub ERP), żeby dane o produktach i zamówieniach synchronizowały się automatycznie.</p>
+                                <p class="card-text">Wtyczka WordPress łącząca WooCommerce z zewnętrznym REST API, tak jak przy integracji z CRM: pobiera produkty i zakłada je w sklepie, sprawdza klientów po adresie e-mail, tworzy zamówienia i przesyła je dalej do API. Zawiera przykład autoryzacji JWT.</p>
                                 <a href="https://github.com/kamilszwaradzki/woocommerce-integration-with-api-demo" target="_blank" class="btn btn-dark btn-sm">Zobacz kod</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card h-100 text-center">
+                            <img src="img/revenue-and-expense-ledger-ksir.png" class="card-img-top" data-full="img/full/revenue-and-expense-ledger-ksir.webp" loading="lazy" alt="Księga przychodów i rozchodów">
+                            <div class="card-body">
+                                <h5 class="card-title">Księga Przychodów i Rozchodów</h5>
+                                <p class="card-text">Elektroniczna księga przychodów i rozchodów (KPiR) dla jednoosobowych działalności, zamiast papieru i arkuszy kalkulacyjnych: wpisy z kolumnami zgodnymi z oficjalnym wzorem, edytowalna tabela i faktury z pozycjami. Symfony 6.4 (JSON API) + React i Material UI, PostgreSQL w Dockerze.</p>
+                                <a href="https://github.com/kamilszwaradzki/revenue-and-expense-ledger-ksir" target="_blank" class="btn btn-dark btn-sm">Zobacz kod</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card h-100 text-center">
+                            <img src="img/grid-maintenance.png" class="card-img-top" data-full="img/full/grid-maintenance.webp" loading="lazy" alt="Grid Maintenance">
+                            <div class="card-body">
+                                <h5 class="card-title">Grid Maintenance</h5>
+                                <p class="card-text">System do zgłaszania awarii i planowania przeglądów infrastruktury energetycznej: stacje, urządzenia, zgłoszenia i uprawnienia oparte na rolach. Java 21 + Spring Boot 3.5, React + TypeScript, PostgreSQL, testy z Testcontainers i Playwright, CI w GitHub Actions.</p>
+                                <a href="https://github.com/kamilszwaradzki/grid-maintenance" target="_blank" class="btn btn-dark btn-sm">Zobacz kod</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card h-100 text-center">
+                            <img src="img/subscription-service.png" class="card-img-top" loading="lazy" alt="Subscription Service">
+                            <div class="card-body">
+                                <h5 class="card-title">Subscription Service</h5>
+                                <p class="card-text">Backend do cyklicznych subskrypcji w SaaS: maszyna stanów z 7 statusami, webhooki płatności podpisane HMAC i okres karencji przed odebraniem dostępu. Symfony + Messenger, warstwy w stylu DDD, zdarzenia domenowe, decyzje opisane w ADR, testy PHPUnit w CI.</p>
+                                <a href="https://github.com/kamilszwaradzki/subscription-service" target="_blank" class="btn btn-dark btn-sm">Zobacz kod</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card h-100 text-center">
+                            <img src="img/freight-forwarding-tms.png" class="card-img-top" data-full="img/full/freight-forwarding-tms.webp" loading="lazy" alt="Freight Forwarding TMS">
+                            <div class="card-body">
+                                <h5 class="card-title">Freight Forwarding TMS</h5>
+                                <p class="card-text">System TMS dla spedycji: zlecenie klienta, oferty przewoźników, realizacja transportu, dokument POD i wyliczenie marży, z pełnym logiem zmian. Symfony 7.4 + Vue 3, PostgreSQL, monolit modułowy z architekturą heksagonalną. Projekt w trakcie budowy.</p>
+                                <a href="https://github.com/kamilszwaradzki/freight-forwarding-tms" target="_blank" class="btn btn-dark btn-sm">Zobacz kod</a>
                             </div>
                         </div>
                     </div>
@@ -140,26 +193,6 @@
                     </div>
                     <div class="col">
                         <div class="card h-100 text-center">
-                            <img src="img/smart-brief-ai.png" class="card-img-top" loading="lazy" alt="Smart Brief AI">
-                            <div class="card-body">
-                                <h5 class="card-title">Smart Brief AI</h5>
-                                <p class="card-text">Aplikacja z AI, która zamienia chaotyczny opis (mail od klienta, notatki ze spotkania) w gotowy dokument roboczy: podsumowanie, zadania, pytania i ryzyka. Skraca planowanie projektu z godzin do minut.</p>
-                                <a href="https://github.com/kamilszwaradzki/smart-brief-ai" target="_blank" class="btn btn-dark btn-sm">Zobacz kod</a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col">
-                        <div class="card h-100 text-center">
-                            <img src="img/revenue-and-expense-ledger-ksir.png" class="card-img-top" loading="lazy" alt="Księga przychodów i rozchodów">
-                            <div class="card-body">
-                                <h5 class="card-title">Księga Przychodów i Rozchodów</h5>
-                                <p class="card-text">Elektroniczna księga przychodów i rozchodów (KPiR) dla jednoosobowych działalności — rejestruje przychody/koszty, przechowuje faktury, automatycznie liczy PIT i VAT oraz generuje zestawienia. Zastępuje Excel i papierowe księgi.</p>
-                                <a href="https://github.com/kamilszwaradzki/revenue-and-expense-ledger-ksir" target="_blank" class="btn btn-dark btn-sm">Zobacz kod</a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col">
-                        <div class="card h-100 text-center">
                             <img src="img/react-frontend-demo.png" class="card-img-top" loading="lazy" alt="React Frontend Demo">
                             <div class="card-body">
                                 <h5 class="card-title">React Frontend Demo</h5>
@@ -170,61 +203,11 @@
                     </div>
                     <div class="col">
                         <div class="card h-100 text-center">
-                            <img src="img/go-backend-demo.png" class="card-img-top" loading="lazy" alt="Go Backend Demo">
-                            <div class="card-body">
-                                <h5 class="card-title">Go Backend Demo</h5>
-                                <p class="card-text">Proste REST API w Go (Gorilla Mux) do zarządzania zadaniami — przykład lekkiego, szybkiego backendu tam, gdzie liczy się wydajność, np. jako mikroserwis obok głównej aplikacji PHP.</p>
-                                <a href="https://github.com/kamilszwaradzki/go-backend-demo" target="_blank" class="btn btn-dark btn-sm">Zobacz kod</a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col">
-                        <div class="card h-100 text-center">
-                            <img src="img/subscription-service.png" class="card-img-top" loading="lazy" alt="Subscription Service">
-                            <div class="card-body">
-                                <h5 class="card-title">Subscription Service</h5>
-                                <p class="card-text">System zarządzania cyklicznymi subskrypcjami z webhookami płatności i retry logic — szkielet pod SaaS rozliczany abonamentowo. Symfony + Docker + testy, zaprojektowany, by pokazać architekturę backendową i event flow.</p>
-                                <a href="https://github.com/kamilszwaradzki/subscription-service" target="_blank" class="btn btn-dark btn-sm">Zobacz kod</a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col">
-                        <div class="card h-100 text-center">
-                            <img src="img/JobApps.png" class="card-img-top" loading="lazy" alt="JobApps">
-                            <div class="card-body">
-                                <h5 class="card-title">JobApps</h5>
-                                <p class="card-text">Aplikacja do organizacji poszukiwań pracy — śledzi firmy, daty aplikacji i statusy (wysłane / rozmowa / oferta), żeby nie zgubić żadnej szansy. Przydatna też jako szkielet CRM-a do śledzenia leadów.</p>
-                                <a href="https://github.com/kamilszwaradzki/awesome-compose/tree/master/react-express-mongodb" target="_blank" class="btn btn-dark btn-sm">Zobacz kod</a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col">
-                        <div class="card h-100 text-center">
                             <img src="img/PowerPlant.png" class="card-img-top" loading="lazy" alt="PowerPlant">
                             <div class="card-body">
                                 <h5 class="card-title">PowerPlant</h5>
                                 <p class="card-text">Symulacja 20 generatorów energii wysyłających dane w czasie rzeczywistym do MongoDB, z dziennymi raportami średniej mocy. Przykład architektury do zbierania i agregowania danych z wielu urządzeń IoT.</p>
                                 <a href="https://github.com/kamilszwaradzki/PowerPlant" target="_blank" class="btn btn-dark btn-sm">Zobacz kod</a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col">
-                        <div class="card h-100 text-center">
-                            <img src="img/chat-miniaturka.png" class="card-img-top" loading="lazy" alt="ChatBetweenUsers">
-                            <div class="card-body">
-                                <h5 class="card-title">ChatBetweenUsers</h5>
-                                <p class="card-text">Czat między zalogowanymi użytkownikami w czasie rzeczywistym — podstawa pod komunikator wewnętrzny, wsparcie klienta na żywo albo czat w aplikacji SaaS.</p>
-                                <a href="https://github.com/kamilszwaradzki/ChatBetweenUsers" target="_blank" class="btn btn-dark btn-sm">Zobacz kod</a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col">
-                        <div class="card h-100 text-center">
-                            <img src="img/WzorceProjektowe.png" class="card-img-top" loading="lazy" alt="Design Patterns in PHP">
-                            <div class="card-body">
-                                <h5 class="card-title">Wzorce projektowe w PHP</h5>
-                                <p class="card-text">Implementacje klasycznych wzorców projektowych w PHP na podstawie "Head First! Design Patterns" — pokazuje znajomość dobrych praktyk architektonicznych, nie tylko "pisania kodu, który działa".</p>
-                                <a href="https://github.com/kamilszwaradzki/WzorceProjektowe" target="_blank" class="btn btn-dark btn-sm">Zobacz kod</a>
                             </div>
                         </div>
                     </div>

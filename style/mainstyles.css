@@ -524,3 +524,24 @@ font-size: 20px;
     .service-slide { padding: 1rem 2rem; min-height: 470px; }
 }
 .service-slide-link i { display: inline-block; margin-left: 0.4rem; }
+
+/* Powiększanie zdjęć w portfolio */
+.zoomable { cursor: zoom-in; transition: opacity .15s; }
+.zoomable:hover { opacity: .9; }
+#image-zoom-modal .modal-content img { width: 100%; height: auto; max-height: 85vh; object-fit: contain; }
+#image-zoom-modal .btn-close { position: absolute; top: .75rem; right: .75rem; padding: .6rem; border-radius: 50%; background-color: rgba(255, 255, 255, .9); box-shadow: 0 1px 6px rgba(0, 0, 0, .35); opacity: 1; }
+.modal-backdrop.show { opacity: .85; }
+
+/* Nagłówek na stronie głównej */
+.hero-title { font-size: clamp(1.6rem, 3.6vw, 3rem); line-height: 1.15; }
+.hero-stack { display: block; overflow: hidden; color: var(--accent); font-size: .7em; margin-top: .25rem; }
+/* Kropka jest przed każdą pozycją; ujemny margines chowa ją na początku każdej linii */
+.hero-stack-in { display: flex; flex-wrap: wrap; margin-left: -1.1em; }
+.hero-stack-in > span { white-space: nowrap; }
+.hero-stack-in > span::before { content: "•"; display: inline-block; width: 1.1em; text-align: center; color: var(--accent-dark); font-weight: 400; }
+
+/* Zwijane umiejętności na stronie "O mnie" */
+.skills-toggle.collapsed .when-open,
+.skills-toggle:not(.collapsed) .when-collapsed { display: none; }
+.skills-toggle .bi-chevron-down { display: inline-block; transition: transform .2s; }
+.skills-toggle:not(.collapsed) .bi-chevron-down { transform: rotate(180deg); }
