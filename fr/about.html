@@ -3,17 +3,17 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Profil professionnel, compétences et expérience commerciale de Kamil Szwaradzki — développeur PHP spécialisé en Symfony, Laravel et PrestaShop.">
+    <meta name="description" content="Profil professionnel, compétences et expérience commerciale de Kamil Szwaradzki, développeur PHP spécialisé en Symfony, Laravel et PrestaShop.">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Code4All - Kamil Szwaradzki">
     <meta property="og:locale" content="fr_FR">
     <meta property="og:url" content="https://code4all.eu/fr/about">
     <meta property="og:title" content="À propos | Code4All">
-    <meta property="og:description" content="Profil professionnel, compétences et expérience commerciale de Kamil Szwaradzki — développeur PHP spécialisé en Symfony, Laravel et PrestaShop.">
+    <meta property="og:description" content="Profil professionnel, compétences et expérience commerciale de Kamil Szwaradzki, développeur PHP spécialisé en Symfony, Laravel et PrestaShop.">
     <meta property="og:image" content="https://code4all.eu/img/bg_profile_with_img.png">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="À propos | Code4All">
-    <meta name="twitter:description" content="Profil professionnel, compétences et expérience commerciale de Kamil Szwaradzki — développeur PHP spécialisé en Symfony, Laravel et PrestaShop.">
+    <meta name="twitter:description" content="Profil professionnel, compétences et expérience commerciale de Kamil Szwaradzki, développeur PHP spécialisé en Symfony, Laravel et PrestaShop.">
     <meta name="twitter:image" content="https://code4all.eu/img/bg_profile_with_img.png">
     <link rel="icon" href="../img/favicon.ico" sizes="any">
     <link rel="icon" type="image/png" href="../img/favicon-32.png" sizes="32x32">
@@ -131,6 +131,7 @@
                                     <span class="skill-tag">MySQL</span>
                                     <span class="skill-tag">PostgreSQL</span>
                                     <span class="skill-tag">Redis</span>
+                                    <span class="skill-tag">RabbitMQ</span>
                                     <span class="skill-tag">Docker</span>
                                     <span class="skill-tag">CI/CD (GitLab)</span>
                                     <span class="skill-tag">Git</span>
@@ -151,11 +152,14 @@
                                 <h3>Autres langages &amp; technologies</h3>
                                 <div class="skill-tags">
                                     <span class="skill-tag">Ruby on Rails</span>
-                                    <span class="skill-tag">Python / Flask</span>
+                                    <span class="skill-tag">Java / Spring Boot</span>
+                                    <span class="skill-tag">Python (Django, FastAPI, Flask)</span>
+                                    <span class="skill-tag">C# / .NET</span>
                                     <span class="skill-tag">Go</span>
                                     <span class="skill-tag">C++</span>
                                     <span class="skill-tag">Node.js</span>
                                     <span class="skill-tag">TypeScript</span>
+                                    <span class="skill-tag">Angular</span>
                                     <span class="skill-tag">Kotlin / Swift / Flutter</span>
                                 </div>
                             </div>
@@ -198,10 +202,18 @@
                                 <div class="card-body">
                                     <h3 class="h5">Polyvalence</h3>
                                     <p class="text-wrap">
-                                        En dehors de PHP, j'ai aussi testé Ruby on Rails (formation terminée sur The Odin Project), un peu de Python/Flask, Go, et même du développement mobile — Kotlin, Swift, Flutter. Je me suis aussi essayé à l'IA/Data Science. Cela me permet de mieux comprendre l'ensemble du système, pas seulement la partie dont je suis responsable.
+                                        Au quotidien je travaille en PHP, mais sur mon temps libre je regarde comment on résout les mêmes problèmes dans d'autres langages. Tout est sur mon GitHub :
                                     </p>
+                                    <ul class="text-wrap">
+                                        <li><strong>Java / Spring Boot :</strong> un système de signalement de pannes et d'inspections pour l'infrastructure du réseau électrique (Spring Boot 3, React avec TypeScript, PostgreSQL, tests avec Testcontainers et Playwright), et une API qui récupère les dépôts GitHub avec des threads virtuels.</li>
+                                        <li><strong>Python :</strong> une API REST de budget personnel en Django et DRF, et un service FastAPI qui prévoit la demande à partir de l'historique des ventes et indique quoi réapprovisionner et en quelle quantité.</li>
+                                        <li><strong>Ruby on Rails :</strong> une application de planning pour une école de danse en Rails 8 avec Hotwire (inscriptions, liste d'attente, cartes de cours). Avant ça, j'ai suivi la formation The Odin Project.</li>
+                                        <li><strong>.NET :</strong> je réécris ce même système d'école de danse en ASP.NET Core et EF Core pour apprendre le C# sur un domaine que je connais déjà.</li>
+                                        <li><strong>Go et Node.js :</strong> un worker qui enregistre les événements de commande de RabbitMQ dans MySQL sans doublons, et un service Express qui reçoit les webhooks de la boutique, vérifie la signature et transmet les commandes.</li>
+                                        <li><strong>Frontend :</strong> un dashboard Angular avec RxJS qui affiche des métriques en direct via WebSocket.</li>
+                                    </ul>
                                     <p class="text-wrap mb-0">
-                                        Je travaille avec Claude Code au quotidien — pour le refactoring, la revue de code, les tests. Je le considère comme un outil de plus dans la boîte à outils, pas comme une mode passagère.
+                                        Ça m'aide aussi sur les projets clients. Je m'y retrouve plus vite dans le code de quelqu'un d'autre, même dans un autre langage, comme lors de la panne de paiement décrite plus bas.
                                     </p>
                                 </div>
                             </div>
@@ -212,7 +224,7 @@
                             <div class="card">
                                 <div class="card-body">
                                     <p class="text-wrap">
-                                        Un bon exemple de ma façon de travailler : sur un projet, le processus de paiement au moment du checkout d'une boutique Shopify a cessé de fonctionner. Les clients ne pouvaient plus finaliser leurs achats, et l'entreprise perdait des ventes à chaque heure qui passait. La personne auparavant responsable de cette intégration avait tout simplement disparu — aucune passation, aucune documentation. Le client s'est retrouvé seul face au problème. Le code était en Python/Flask avec l'API Shopify, en dehors de ma spécialisation principale.
+                                        Un bon exemple de ma façon de travailler : sur un projet, le processus de paiement au moment du checkout d'une boutique Shopify a cessé de fonctionner. Les clients ne pouvaient plus finaliser leurs achats, et l'entreprise perdait des ventes à chaque heure qui passait. La personne auparavant responsable de cette intégration avait tout simplement disparu. Aucune passation, aucune documentation. Le client s'est retrouvé seul face au problème. Le code était en Python/Flask avec l'API Shopify, en dehors de ma spécialisation principale.
                                     </p>
                                     <p class="text-wrap">
                                         Je me suis penché sur ce code inconnu, j'ai trouvé le bug et déployé le correctif le jour même. Les paiements ont repris avant que la perte ne devienne sérieuse.
@@ -227,6 +239,14 @@
                         <section id="references" class="my-5">
                             <h2>Ce que disent les clients</h2>
                             <div class="card">
+                                <div class="card-body">
+                                    <blockquote class="text-wrap mb-2" style="font-style: italic;">
+                                        « Kamil a accompli les tâches qui lui étaient confiées avec rigueur et dans les délais. Il dispose d'une bonne base technique et s'est rapidement familiarisé avec de nouveaux sujets. Il a travaillé de manière autonome et efficace. (…) Nous recommandons Kamil comme un développeur compétent et fiable. »
+                                    </blockquote>
+                                    <p class="text-wrap mb-0 fw-semibold">— Dr.-Ing. Katarzyna Zdanowicz, CEO, FOLAB GmbH</p>
+                                </div>
+                            </div>
+                            <div class="card mt-3">
                                 <div class="card-body">
                                     <blockquote class="text-wrap mb-2" style="font-style: italic;">
                                         « Kamil Szwaradzki s'est distingué avant tout par sa communication et sa fiabilité. C'est un collaborateur extrêmement précieux — je suis certain qu'il excellera dans n'importe quel poste lié au développement Laravel. »
@@ -255,7 +275,7 @@
                                     <div class="card h-100">
                                         <div class="card-body">
                                             <h3 class="h5">Boutique de cartes cadeaux</h3>
-                                            <p class="text-wrap">J'ai construit une plateforme e-commerce de A à Z (Symfony + OpenCart) qui a permis à l'entreprise d'entrer sur un nouveau marché international. J'ai ajouté une recherche floue, un système de modèles d'e-mails automatisé, et stabilisé le processus de déploiement — les campagnes démarraient ~50 % plus vite et le déploiement a été réduit de ~30 %.</p>
+                                            <p class="text-wrap">J'ai construit une plateforme e-commerce de A à Z (Symfony + OpenCart) qui a permis à l'entreprise d'entrer sur un nouveau marché international. J'ai ajouté une recherche floue, un système de modèles d'e-mails automatisé, et stabilisé le processus de déploiement. Les campagnes démarraient ~50 % plus vite et le déploiement a été réduit de ~30 %.</p>
                                             <p class="text-wrap small text-muted mb-2">ZEN Technology B.V.</p>
                                             <div class="tech-tags">
                                                 <span class="tech-tag">Symfony 6</span><span class="tech-tag">OpenCart</span><span class="tech-tag">Docker</span><span class="tech-tag">MySQL</span>
@@ -290,7 +310,7 @@
                                 <div class="col">
                                     <div class="card h-100">
                                         <div class="card-body">
-                                            <h3 class="h5">Blog multilingue — projet personnel</h3>
+                                            <h3 class="h5">Blog multilingue (projet personnel)</h3>
                                             <p class="text-wrap">J'ai conçu et je maintiens moi-même mon propre CMS écrit en PHP à partir de zéro : i18n, cache, optimisation des requêtes SQL, déploiement et sauvegardes automatiques sur mon propre VPS.</p>
                                             <p class="text-wrap small text-muted mb-2">Projet personnel, en cours</p>
                                             <div class="tech-tags">
@@ -303,7 +323,7 @@
                                     <div class="card h-100">
                                         <div class="card-body">
                                             <h3 class="h5">php-backend-demo</h3>
-                                            <p class="text-wrap">Une API RESTful pour la gestion de tâches en Laravel 10 — un projet open source montrant du code propre et de bonnes pratiques en dehors des projets clients couverts par un NDA.</p>
+                                            <p class="text-wrap">Une API RESTful pour la gestion de tâches en Laravel 10. Un projet open source montrant du code propre et de bonnes pratiques en dehors des projets clients couverts par un NDA.</p>
                                             <a href="https://github.com/kamilszwaradzki/php-backend-demo" target="_blank" rel="noopener" class="d-inline-flex align-items-center gap-1 mb-2" style="color:var(--accent);"><i class="bi-github"></i> Voir le code sur GitHub</a>
                                             <div class="tech-tags">
                                                 <span class="tech-tag">Laravel 10</span><span class="tech-tag">API REST</span>
@@ -315,7 +335,7 @@
                                     <div class="card h-100">
                                         <div class="card-body">
                                             <h3 class="h5">project-manager</h3>
-                                            <p class="text-wrap">Un projet annexe de gestion de projets — un autre exemple de code consultable sans restriction de NDA.</p>
+                                            <p class="text-wrap">Un projet annexe de gestion de projets. Un autre exemple de code consultable sans restriction de NDA.</p>
                                             <a href="https://github.com/kamilszwaradzki/project-manager" target="_blank" rel="noopener" class="d-inline-flex align-items-center gap-1 mb-2" style="color:var(--accent);"><i class="bi-github"></i> Voir le code sur GitHub</a>
                                             <div class="tech-tags">
                                                 <span class="tech-tag">Laravel</span><span class="tech-tag">Blade</span>
@@ -331,7 +351,7 @@
                 <div class="row my-5">
                     <div class="col text-center">
                         <p class="fs-5 mb-3">
-                            Je travaille à distance, en B2B, et j'accepte des projets aussi bien en Pologne qu'à l'étranger. Si vous cherchez quelqu'un qui prendra l'entière responsabilité du backend — contactez-moi.
+                            Je travaille à distance, en B2B, et j'accepte des projets aussi bien en Pologne qu'à l'étranger. Si vous cherchez quelqu'un qui prendra l'entière responsabilité du backend, contactez-moi.
                         </p>
                         <a href="contact" class="btn btn-outline-dark rounded-pill px-4"><i class="bi-telephone-outbound me-1"></i>Me contacter</a>
                     </div>

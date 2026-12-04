@@ -3,17 +3,17 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Professional profile, skills and commercial experience of Kamil Szwaradzki — a PHP developer specializing in Symfony, Laravel and PrestaShop.">
+    <meta name="description" content="Professional profile, skills and commercial experience of Kamil Szwaradzki, a PHP developer specializing in Symfony, Laravel and PrestaShop.">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Code4All - Kamil Szwaradzki">
     <meta property="og:locale" content="en_US">
     <meta property="og:url" content="https://code4all.eu/en/about">
     <meta property="og:title" content="About Me | Code4All">
-    <meta property="og:description" content="Professional profile, skills and commercial experience of Kamil Szwaradzki — a PHP developer specializing in Symfony, Laravel and PrestaShop.">
+    <meta property="og:description" content="Professional profile, skills and commercial experience of Kamil Szwaradzki, a PHP developer specializing in Symfony, Laravel and PrestaShop.">
     <meta property="og:image" content="https://code4all.eu/img/bg_profile_with_img.png">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="About Me | Code4All">
-    <meta name="twitter:description" content="Professional profile, skills and commercial experience of Kamil Szwaradzki — a PHP developer specializing in Symfony, Laravel and PrestaShop.">
+    <meta name="twitter:description" content="Professional profile, skills and commercial experience of Kamil Szwaradzki, a PHP developer specializing in Symfony, Laravel and PrestaShop.">
     <meta name="twitter:image" content="https://code4all.eu/img/bg_profile_with_img.png">
     <link rel="icon" href="../img/favicon.ico" sizes="any">
     <link rel="icon" type="image/png" href="../img/favicon-32.png" sizes="32x32">
@@ -131,6 +131,7 @@
                                     <span class="skill-tag">MySQL</span>
                                     <span class="skill-tag">PostgreSQL</span>
                                     <span class="skill-tag">Redis</span>
+                                    <span class="skill-tag">RabbitMQ</span>
                                     <span class="skill-tag">Docker</span>
                                     <span class="skill-tag">CI/CD (GitLab)</span>
                                     <span class="skill-tag">Git</span>
@@ -151,11 +152,14 @@
                                 <h3>Other languages &amp; tech</h3>
                                 <div class="skill-tags">
                                     <span class="skill-tag">Ruby on Rails</span>
-                                    <span class="skill-tag">Python / Flask</span>
+                                    <span class="skill-tag">Java / Spring Boot</span>
+                                    <span class="skill-tag">Python (Django, FastAPI, Flask)</span>
+                                    <span class="skill-tag">C# / .NET</span>
                                     <span class="skill-tag">Go</span>
                                     <span class="skill-tag">C++</span>
                                     <span class="skill-tag">Node.js</span>
                                     <span class="skill-tag">TypeScript</span>
+                                    <span class="skill-tag">Angular</span>
                                     <span class="skill-tag">Kotlin / Swift / Flutter</span>
                                 </div>
                             </div>
@@ -198,10 +202,18 @@
                                 <div class="card-body">
                                     <h3 class="h5">Versatility</h3>
                                     <p class="text-wrap">
-                                        Beyond PHP, I've also tried Ruby on Rails (completed The Odin Project course), some Python/Flask, Go, and even mobile development — Kotlin, Swift, Flutter. I've also dabbled in AI/Data Science. It makes it easier for me to understand the whole system, not just the piece I happen to be responsible for.
+                                        My day job is PHP, but in my own time I look at how the same problems get solved in other languages. All of it is on my GitHub:
                                     </p>
+                                    <ul class="text-wrap">
+                                        <li><strong>Java / Spring Boot:</strong> a failure reporting and inspection system for power grid infrastructure (Spring Boot 3, React with TypeScript, PostgreSQL, tests with Testcontainers and Playwright), plus an API that fetches GitHub repositories using virtual threads.</li>
+                                        <li><strong>Python:</strong> a personal budget REST API in Django and DRF, and a FastAPI service that forecasts demand from sales history and suggests what to reorder and how much.</li>
+                                        <li><strong>Ruby on Rails:</strong> a scheduling app for a dance school in Rails 8 with Hotwire (enrollments, a waitlist, class passes). Before that I went through The Odin Project course.</li>
+                                        <li><strong>.NET:</strong> I'm rewriting the same dance school system in ASP.NET Core and EF Core to learn C# on a domain I already know.</li>
+                                        <li><strong>Go and Node.js:</strong> a worker that saves order events from RabbitMQ to MySQL without duplicates, and an Express service that receives shop webhooks, checks the signature and passes orders on.</li>
+                                        <li><strong>Frontend:</strong> an Angular dashboard with RxJS that shows live metrics over WebSocket.</li>
+                                    </ul>
                                     <p class="text-wrap mb-0">
-                                        I work with Claude Code every day — for refactoring, code review, testing. I treat it as another tool in the toolbox, not a passing trend.
+                                        It helps in client work too. Getting into someone else's code in a different language is a lot easier, like with the payment failure described below.
                                     </p>
                                 </div>
                             </div>
@@ -212,7 +224,7 @@
                             <div class="card">
                                 <div class="card-body">
                                     <p class="text-wrap">
-                                        A good example of how I work: on one project, the checkout payment process on a Shopify store stopped working. Customers couldn't complete purchases, and the company was losing sales by the hour. The person previously responsible for that integration had simply disappeared — no handover, no documentation. The client was left alone with the problem. The code was in Python/Flask with the Shopify API — outside my main specialization.
+                                        A good example of how I work: on one project, the checkout payment process on a Shopify store stopped working. Customers couldn't complete purchases, and the company was losing sales by the hour. The person previously responsible for that integration had simply disappeared. No handover, no documentation. The client was left alone with the problem. The code was in Python/Flask with the Shopify API, outside my main specialization.
                                     </p>
                                     <p class="text-wrap">
                                         I sat down with unfamiliar code, found the bug, and shipped the fix the same day. Payments were back before the losses became serious.
@@ -227,6 +239,14 @@
                         <section id="references" class="my-5">
                             <h2>What clients say</h2>
                             <div class="card">
+                                <div class="card-body">
+                                    <blockquote class="text-wrap mb-2" style="font-style: italic;">
+                                        "Kamil carried out the tasks assigned to him reliably and on time. He has a good technical background and quickly got up to speed with new topics. He worked independently and efficiently. (…) We recommend Kamil as a competent and dependable developer."
+                                    </blockquote>
+                                    <p class="text-wrap mb-0 fw-semibold">— Dr.-Ing. Katarzyna Zdanowicz, CEO, FOLAB GmbH</p>
+                                </div>
+                            </div>
+                            <div class="card mt-3">
                                 <div class="card-body">
                                     <blockquote class="text-wrap mb-2" style="font-style: italic;">
                                         "Kamil Szwaradzki stood out above all for his communication and reliability. He's an extremely valuable team member — I'm confident he'll do great in any role involving Laravel development."
@@ -255,7 +275,7 @@
                                     <div class="card h-100">
                                         <div class="card-body">
                                             <h3 class="h5">Gift card store</h3>
-                                            <p class="text-wrap">Built an e-commerce platform from scratch (Symfony + OpenCart) that let the company enter a new, international market. Added fuzzy search, an automated email template system, and stabilized the deployment process — campaigns launched ~50% faster and deployment time dropped by ~30%.</p>
+                                            <p class="text-wrap">Built an e-commerce platform from scratch (Symfony + OpenCart) that let the company enter a new, international market. Added fuzzy search, an automated email template system, and stabilized the deployment process. Campaigns launched ~50% faster and deployment time dropped by ~30%.</p>
                                             <p class="text-wrap small text-muted mb-2">ZEN Technology B.V.</p>
                                             <div class="tech-tags">
                                                 <span class="tech-tag">Symfony 6</span><span class="tech-tag">OpenCart</span><span class="tech-tag">Docker</span><span class="tech-tag">MySQL</span>
@@ -290,7 +310,7 @@
                                 <div class="col">
                                     <div class="card h-100">
                                         <div class="card-body">
-                                            <h3 class="h5">Multilingual blog — personal project</h3>
+                                            <h3 class="h5">Multilingual blog (personal project)</h3>
                                             <p class="text-wrap">Designed and personally maintain my own CMS written in PHP from scratch: i18n, caching, SQL query optimization, deployment and automated backups on my own VPS.</p>
                                             <p class="text-wrap small text-muted mb-2">Personal project, ongoing</p>
                                             <div class="tech-tags">
@@ -303,7 +323,7 @@
                                     <div class="card h-100">
                                         <div class="card-body">
                                             <h3 class="h5">php-backend-demo</h3>
-                                            <p class="text-wrap">A RESTful API for task management in Laravel 10 — an open-source project showing clean code and good practices outside NDA-covered client work.</p>
+                                            <p class="text-wrap">A RESTful API for task management in Laravel 10. An open-source project showing clean code and good practices outside NDA-covered client work.</p>
                                             <a href="https://github.com/kamilszwaradzki/php-backend-demo" target="_blank" rel="noopener" class="d-inline-flex align-items-center gap-1 mb-2" style="color:var(--accent);"><i class="bi-github"></i> View code on GitHub</a>
                                             <div class="tech-tags">
                                                 <span class="tech-tag">Laravel 10</span><span class="tech-tag">REST API</span>
@@ -315,7 +335,7 @@
                                     <div class="card h-100">
                                         <div class="card-body">
                                             <h3 class="h5">project-manager</h3>
-                                            <p class="text-wrap">A side project management tool — another example of code you can look at without any NDA restrictions.</p>
+                                            <p class="text-wrap">A side project management tool. Another example of code you can look at without any NDA restrictions.</p>
                                             <a href="https://github.com/kamilszwaradzki/project-manager" target="_blank" rel="noopener" class="d-inline-flex align-items-center gap-1 mb-2" style="color:var(--accent);"><i class="bi-github"></i> View code on GitHub</a>
                                             <div class="tech-tags">
                                                 <span class="tech-tag">Laravel</span><span class="tech-tag">Blade</span>
@@ -331,7 +351,7 @@
                 <div class="row my-5">
                     <div class="col text-center">
                         <p class="fs-5 mb-3">
-                            I work remotely, on a B2B basis, and take on projects from Poland and abroad alike. If you're looking for someone who'll take full ownership of the backend — get in touch.
+                            I work remotely, on a B2B basis, and take on projects from Poland and abroad alike. If you're looking for someone who'll take full ownership of the backend, get in touch.
                         </p>
                         <a href="contact" class="btn btn-outline-dark rounded-pill px-4"><i class="bi-telephone-outbound me-1"></i>Get in touch</a>
                     </div>

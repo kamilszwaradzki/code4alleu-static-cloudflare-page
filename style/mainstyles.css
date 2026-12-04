@@ -471,3 +471,56 @@ font-size: 20px;
     background: chartreuse;
     }
 }
+
+/* Slider z usługami na stronie głównej */
+#carouselExampleCaptions .carousel-inner { container-type: inline-size; }
+.service-slide {
+    position: relative;
+    overflow: hidden;
+    min-height: 340px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 2rem 4.5rem;
+    background: linear-gradient(135deg, var(--accent-dark) 0%, var(--accent) 100%);
+    color: #fff;
+}
+.service-slide::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    right: -15%;
+    width: 55%;
+    background: rgba(255, 255, 255, 0.07);
+    transform: skewX(-20deg);
+    pointer-events: none;
+}
+.service-slide > * { position: relative; z-index: 1; }
+.service-slide-icon { font-size: 2.5rem; line-height: 1; margin-bottom: 0.75rem; }
+.service-slide-title { font-size: 1.75rem; font-weight: 700; line-height: 1.2; margin-bottom: 0.5rem; }
+.service-slide-text { font-size: 1.1rem; max-width: 34rem; margin-bottom: 1rem; opacity: 0.92; }
+.service-slide-link {
+    color: #fff;
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+.service-slide-link:hover, .service-slide-link:focus { color: #fff; opacity: 0.85; }
+@container (max-width: 560px) {
+    .service-slide { padding: 1.5rem 3rem; min-height: 380px; }
+    .service-slide-icon { font-size: 2rem; margin-bottom: 0.5rem; }
+    .service-slide-title { font-size: 1.3rem; }
+    .service-slide-text { font-size: 0.98rem; }
+}
+@container (max-width: 340px) {
+    .service-slide { padding: 1.25rem 2.25rem; min-height: 410px; }
+    .service-slide-title { font-size: 1.2rem; }
+    .service-slide-text { font-size: 0.92rem; }
+}
+@container (max-width: 250px) {
+    .service-slide { padding: 1rem 2rem; min-height: 470px; }
+}
+.service-slide-link i { display: inline-block; margin-left: 0.4rem; }
