@@ -94,10 +94,13 @@
                                     <span class="skill-tag">Symfony</span>
                                     <span class="skill-tag">Laravel</span>
                                     <span class="skill-tag">CodeIgniter</span>
+                                    <span class="skill-tag">CakePHP</span>
                                     <span class="skill-tag">REST API</span>
                                     <span class="skill-tag">API Platform</span>
                                     <span class="skill-tag">Doctrine ORM</span>
                                     <span class="skill-tag">PHPUnit</span>
+                                    <span class="skill-tag">Vitest</span>
+                                    <span class="skill-tag">Playwright</span>
                                     <span class="skill-tag">YAML / XML</span>
                                 </div>
                             </div>
@@ -105,8 +108,11 @@
                                 <h3>Frontend</h3>
                                 <div class="skill-tags">
                                     <span class="skill-tag">JS / CSS / HTML</span>
+                                    <span class="skill-tag">TypeScript</span>
                                     <span class="skill-tag">React</span>
                                     <span class="skill-tag">Vue.js</span>
+                                    <span class="skill-tag">Quasar</span>
+                                    <span class="skill-tag">Electron</span>
                                     <span class="skill-tag">jQuery</span>
                                     <span class="skill-tag">Backbone.js</span>
                                     <span class="skill-tag">Riot.js</span>
@@ -133,7 +139,7 @@
                                     <span class="skill-tag">Redis</span>
                                     <span class="skill-tag">RabbitMQ</span>
                                     <span class="skill-tag">Docker</span>
-                                    <span class="skill-tag">CI/CD (GitLab)</span>
+                                    <span class="skill-tag">CI/CD (GitLab CI, Jenkins)</span>
                                     <span class="skill-tag">Git</span>
                                     <span class="skill-tag">Apache / Nginx / Linux</span>
                                     <span class="skill-tag">Bash / SSH (VPS)</span>
@@ -161,7 +167,6 @@
                                             <span class="skill-tag">Go</span>
                                             <span class="skill-tag">C++</span>
                                             <span class="skill-tag">Node.js</span>
-                                            <span class="skill-tag">TypeScript</span>
                                             <span class="skill-tag">Angular</span>
                                             <span class="skill-tag">Kotlin / Swift / Flutter</span>
                                         </div>
@@ -170,7 +175,7 @@
                                         <h3>Języki</h3>
                                         <div class="skill-tags">
                                             <span class="skill-tag">Polski (ojczysty)</span>
-                                            <span class="skill-tag">Angielski B2</span>
+                                            <span class="skill-tag">Angielski C1</span>
                                             <span class="skill-tag">Niemiecki B1</span>
                                         </div>
                                     </div>
@@ -279,11 +284,47 @@
                                 <div class="col">
                                     <div class="card h-100">
                                         <div class="card-body">
+                                            <h3 class="h5">Aplikacja do analizy danych z czujników</h3>
+                                            <p class="text-wrap">Rozwijałem aplikację desktopową do analizy danych z czujników światłowodowych używanych do monitorowania konstrukcji: naprawiłem błędy odziedziczone po poprzednich programistach, przyspieszyłem wyświetlanie wykresów i sam zbudowałem mapę cieplną danych.</p>
+                                            <p class="text-wrap small text-muted mb-2">FOLAB GmbH</p>
+                                            <div class="tech-tags">
+                                                <span class="tech-tag">TypeScript</span><span class="tech-tag">Vue 3</span><span class="tech-tag">Quasar 2</span><span class="tech-tag">Electron 44/45</span><span class="tech-tag">Chart.js 4</span><span class="tech-tag">Vitest</span><span class="tech-tag">Playwright</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col">
+                                    <div class="card h-100">
+                                        <div class="card-body">
+                                            <h3 class="h5">System magazynowy dla handlu częściami samochodowymi</h3>
+                                            <p class="text-wrap">Rozwijałem duży, starszy system w CakePHP: statystyki rentowności aut, obsługę produktów i demontażu pojazdów oraz poprawki w magazynie przy anulowanych zamówieniach.</p>
+                                            <p class="text-wrap small text-muted mb-2">GLOBALPARTS-EU</p>
+                                            <div class="tech-tags">
+                                                <span class="tech-tag">PHP 7.4</span><span class="tech-tag">CakePHP</span><span class="tech-tag">MariaDB</span><span class="tech-tag">Redis</span><span class="tech-tag">Docker</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col">
+                                    <div class="card h-100">
+                                        <div class="card-body">
+                                            <h3 class="h5">System do tworzenia i zarządzania dokumentami</h3>
+                                            <p class="text-wrap">Zaprojektowałem i zbudowałem system webowy do tworzenia i zarządzania dokumentami, który klient odebrał zgodnie z wytycznymi. W działającym już systemie przeprowadziłem aktualizację z Laravela 10 do 12.</p>
+                                            <p class="text-wrap small text-muted mb-2">Encrypted Software Maciej Lewandowski</p>
+                                            <div class="tech-tags">
+                                                <span class="tech-tag">Laravel 10 → 12</span><span class="tech-tag">PHP 8</span><span class="tech-tag">MySQL</span><span class="tech-tag">TinyMCE</span><span class="tech-tag">Leaflet.js</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col">
+                                    <div class="card h-100">
+                                        <div class="card-body">
                                             <h3 class="h5">Sklep z kartami podarunkowymi</h3>
-                                            <p class="text-wrap">Zbudowałem od podstaw platformę e-commerce (Symfony + OpenCart), która pozwoliła firmie wejść na nowy, międzynarodowy rynek. Dodałem wyszukiwarkę fuzzy, automatyczny system szablonów e-mail i ustabilizowałem proces wdrożeń. Kampanie ruszały o ~50% szybciej, a deployment skrócił się o ~30%.</p>
+                                            <p class="text-wrap">Rozwijałem platformę e-commerce (Symfony + OpenCart), zarówno starą, jak i nową wersję sklepu, dzięki której firma weszła na nowy, międzynarodowy rynek. Dodałem automatyczny system szablonów e-mail i ustabilizowałem proces wdrożeń. Kampanie ruszały o ~50% szybciej, a deployment skrócił się o ~30%.</p>
                                             <p class="text-wrap small text-muted mb-2">ZEN Technology B.V.</p>
                                             <div class="tech-tags">
-                                                <span class="tech-tag">Symfony 6</span><span class="tech-tag">OpenCart</span><span class="tech-tag">Docker</span><span class="tech-tag">MySQL</span>
+                                                <span class="tech-tag">Symfony 5 / 6</span><span class="tech-tag">OpenCart</span><span class="tech-tag">RabbitMQ</span><span class="tech-tag">Redis</span><span class="tech-tag">Docker</span><span class="tech-tag">MySQL</span>
                                             </div>
                                         </div>
                                     </div>
@@ -292,10 +333,10 @@
                                     <div class="card h-100">
                                         <div class="card-body">
                                             <h3 class="h5">System dla kliniki medycznej</h3>
-                                            <p class="text-wrap">Zaprojektowałem i wdrożyłem REST API do zarządzania pacjentami, wizytami i personelem, z autoryzacją i kontrolą dostępu (RBAC) zgodną z RODO/PHI. Frontend w React z kalendarzem wizyt i automatycznymi przypomnieniami ograniczył liczbę nieodwołanych wizyt.</p>
+                                            <p class="text-wrap">Zaprojektowałem i wdrożyłem REST API do zarządzania pacjentami, wizytami i personelem, z autoryzacją i kontrolą dostępu (RBAC) zgodną z RODO/PHI. Frontend w Vue.js z kalendarzem wizyt i automatycznymi przypomnieniami ograniczył liczbę nieodwołanych wizyt.</p>
                                             <p class="text-wrap small text-muted mb-2">Codehome sp. z o.o.</p>
                                             <div class="tech-tags">
-                                                <span class="tech-tag">Laravel</span><span class="tech-tag">React</span><span class="tech-tag">MySQL</span><span class="tech-tag">RBAC</span>
+                                                <span class="tech-tag">Laravel 9-10</span><span class="tech-tag">Vue.js</span><span class="tech-tag">MySQL</span><span class="tech-tag">RBAC</span>
                                             </div>
                                         </div>
                                     </div>
@@ -307,7 +348,7 @@
                                             <p class="text-wrap">Zautomatyzowałem ręcznie tworzone dokumenty księgowe (Symfony + API Platform + React) i dostarczyłem dedykowany moduł PrestaShop do zarządzania dostępem w sklepie klienta.</p>
                                             <p class="text-wrap small text-muted mb-2">Webniko sp. z o.o.</p>
                                             <div class="tech-tags">
-                                                <span class="tech-tag">Symfony</span><span class="tech-tag">API Platform</span><span class="tech-tag">React</span><span class="tech-tag">PrestaShop</span>
+                                                <span class="tech-tag">Symfony 6.3</span><span class="tech-tag">API Platform 3</span><span class="tech-tag">React 18</span><span class="tech-tag">PostgreSQL</span><span class="tech-tag">PrestaShop 8</span>
                                             </div>
                                         </div>
                                     </div>
@@ -327,23 +368,11 @@
                                 <div class="col">
                                     <div class="card h-100">
                                         <div class="card-body">
-                                            <h3 class="h5">php-backend-demo</h3>
-                                            <p class="text-wrap">RESTful API do zarządzania zadaniami w Laravel 10. Projekt open source pokazujący czysty kod i dobre praktyki poza projektami klienckimi objętymi NDA.</p>
-                                            <a href="https://github.com/kamilszwaradzki/php-backend-demo" target="_blank" rel="noopener" class="d-inline-flex align-items-center gap-1 mb-2" style="color:var(--accent);"><i class="bi-github"></i> Zobacz kod na GitHubie</a>
-                                            <div class="tech-tags">
-                                                <span class="tech-tag">Laravel 10</span><span class="tech-tag">REST API</span>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="col">
-                                    <div class="card h-100">
-                                        <div class="card-body">
                                             <h3 class="h5">project-manager</h3>
-                                            <p class="text-wrap">Poboczny projekt do zarządzania projektami. Kolejny przykład kodu, który można obejrzeć bez ograniczeń NDA.</p>
+                                            <p class="text-wrap">Kanban do zarządzania projektami i zadaniami: tablice z drag&amp;drop, komentarze i tryb ciemny. Laravel 11/12 + Tailwind + Alpine.js, cały kod jest publiczny.</p>
                                             <a href="https://github.com/kamilszwaradzki/project-manager" target="_blank" rel="noopener" class="d-inline-flex align-items-center gap-1 mb-2" style="color:var(--accent);"><i class="bi-github"></i> Zobacz kod na GitHubie</a>
                                             <div class="tech-tags">
-                                                <span class="tech-tag">Laravel</span><span class="tech-tag">Blade</span>
+                                                <span class="tech-tag">Laravel</span><span class="tech-tag">Tailwind</span><span class="tech-tag">Alpine.js</span>
                                             </div>
                                         </div>
                                     </div>
